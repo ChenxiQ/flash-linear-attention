@@ -1,0 +1,20 @@
+fla/utils/ascend_ub_manager.py
+  s_01f0123edf296e::t_733a93466be0a4 211
+  s_01f0123edf296e::t_69a708f33265a7 228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6b49a0d65e8602c8b3d03396732b1db1c6826206",
+  "prompts": {},
+  "sessions": {
+    "s_01f0123edf296e": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "30d92a37-dbdd-40d5-be3a-20fce5a90f96",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": null
+    }
+  }
+}
