@@ -1,0 +1,19 @@
+tests/utils/test_ascend_ub_manager.py
+  s_1f81890e99ec4f::t_83e595295fc5ea 299,317
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "09355ae02c9a89908b3d29847aa53bc07143133d",
+  "prompts": {},
+  "sessions": {
+    "s_1f81890e99ec4f": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "59bc15e0-f83f-422b-ae29-023063276961",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "Chenxi Qian <qcx02367502@antgroup.com>"
+    }
+  }
+}
